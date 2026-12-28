@@ -4,6 +4,9 @@
 
 # 📂 Orta-Avrupa-Turk-Izleri (Central Europe Turkic Traces)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://GitHub.com/arch-yunus/Orta-Avrupa-Turk-izleri/graphs/commit-activity)
 
